@@ -119,3 +119,21 @@ https://jabil-wheels.netlify.app/*  https://corerims.com/:splat  301!
 /ru/products/split-type-forklift-rim-5-00f-10/ /ru/products/5-00f-10-split-wheel/ 301!
 /ru/products/one-piece-forklift-rim-4-33r-8/ /ru/products/4-33r-8-integral-wheel/ 301!
 /ru/products/one-piece-forklift-rim-5-00s-12/ /ru/products/5-00s-12-integral-wheel/ 301!
+# --- 2026-12-30 rectification: duplicate specs + legacy paths ---
+/en/products/24xw12-agricultural-reference-wheel/ /en/products/w12x24-tractor-wheel/ 301!
+/en/products/30xw12-agricultural-reference-wheel/ /en/products/w12x30-tractor-wheel/ 301!
+/en/products/25-15-00-3-0-construction-reference-wheel-07/ /en/products/25-15-00-3-0-construction-reference-wheel/ 301!
+/es/products/24xw12-agricultural-reference-wheel/ /es/products/w12x24-tractor-wheel/ 301!
+/es/products/30xw12-agricultural-reference-wheel/ /es/products/w12x30-tractor-wheel/ 301!
+/es/products/25-15-00-3-0-construction-reference-wheel-07/ /es/products/25-15-00-3-0-construction-reference-wheel/ 301!
+/ru/products/24xw12-agricultural-reference-wheel/ /ru/products/w12x24-tractor-wheel/ 301!
+/ru/products/30xw12-agricultural-reference-wheel/ /ru/products/w12x30-tractor-wheel/ 301!
+/ru/products/25-15-00-3-0-construction-reference-wheel-07/ /ru/products/25-15-00-3-0-construction-reference-wheel/ 301!
+/products/ /en/products/ 301!
+/products/* /en/products/:splat 301!
+/about/ /en/about/ 301!
+/contact/ /en/contact/ 301!
+/services/ /en/services/ 301!
+/resources/ /en/resources/ 301!
+/quality/ /en/quality/ 301!
+/custom-wheels/ /en/custom-wheels/ 301!
